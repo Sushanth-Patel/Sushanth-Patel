@@ -6,9 +6,9 @@
 
 # 👋 Hi, I'm Sushanth Patel
 
-**WEB DEVELOPER | AI/ML ENTHUSIAST | BACKEND DEVELOPER**
+**WEB DEVELOPER | FULL STACK DEVELOPER | BACKEND DEVELOPER**
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=21&duration=2800&pause=900&color=1F6FEB&center=true&vCenter=true&width=800&lines=Full-Stack+Developer;AI%2FML+Enthusiast;Backend+%26+Cloud+Builder;Turning+Ideas+Into+Working+Software" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=21&duration=2800&pause=900&color=1F6FEB&center=true&vCenter=true&width=800&lines=Full-Stack+Developer;Backend+%26+Cloud+Builder;Turning+Ideas+Into+Working+Software" />
 
 </div>
 
