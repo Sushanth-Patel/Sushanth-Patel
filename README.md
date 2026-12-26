@@ -2,11 +2,7 @@
 
 <div align="center">
 
-<img
-  src="https://raw.githubusercontent.com/Sushanth-Patel/Sushanth-Patel/main/LN%20Banner.png"
-  alt="Sushanth Patel banner"
-  width="100%"
-/>
+<img src="./banner.png" alt="Sushanth Patel banner" width="100%">
 
 # 👋 Hi, I'm Sushanth Patel
 
@@ -47,11 +43,7 @@ I focus on turning ideas into reliable software, from REST APIs and real-time me
 
 <td width="30%" align="center" valign="middle">
 
-<img
-  src="https://raw.githubusercontent.com/Sushanth-Patel/Sushanth-Patel/main/SP.jpg"
-  alt="Portrait of Sushanth Patel"
-  width="90%"
-/>
+<img src="./SP.jpg" alt="Portrait of Sushanth Patel" width="90%">
 
 </td>
 
@@ -171,30 +163,6 @@ I focus on turning ideas into reliable software, from REST APIs and real-time me
 ## 🚀 Featured Projects
 
 <table width="100%">
-<tr>
-<td colspan="2" valign="top">
-
-<h3>🎮 <a href="https://github.com/Sushanth-Patel/arcade-points-calculator">Arcade Points Calculator</a></h3>
-
-<p>Calculates Google Skills Arcade points directly from a public profile URL, tracks official 2026 swag tiers, Facilitator milestones, and GEAR bonus eligibility, and syncs official Google Arcade updates automatically every 6 hours via GitHub Actions.</p>
-
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-</p>
-
-<p>
-  <a href="https://sushanth-patel.github.io/arcade-points-calculator/"><img src="https://img.shields.io/badge/Live_Site-1F6FEB?style=flat-square&logo=googlechrome&logoColor=white" alt="Open Arcade Points Calculator live site" /></a>
-  &nbsp;
-  <a href="https://github.com/Sushanth-Patel/arcade-points-calculator"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Arcade Points Calculator GitHub repository" /></a>
-</p>
-
-</td>
-</tr>
-
 <tr>
 <td width="50%" valign="top">
 
