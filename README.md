@@ -170,144 +170,157 @@ I focus on turning ideas into reliable software, from REST APIs and real-time me
 
 ## 🚀 Featured Projects
 
-<details>
-<summary><strong>🎮 Arcade Points Calculator</strong> — Google Skills Arcade Points &amp; Tier Tracker</summary>
+<table width="100%">
+<tr>
+<td colspan="2" valign="top">
 
-<br>
+<h3>🎮 <a href="https://github.com/Sushanth-Patel/arcade-points-calculator">Arcade Points Calculator</a></h3>
 
-Web application that calculates Google Skills Arcade points from a public profile URL, tracks official swag tiers and Facilitator milestones, and syncs official updates automatically via GitHub Actions.
+<p>Calculates Google Skills Arcade points directly from a public profile URL, tracks official 2026 swag tiers, Facilitator milestones, and GEAR bonus eligibility, and syncs official Google Arcade updates automatically every 6 hours via GitHub Actions.</p>
 
-**Tech:**  
-`TypeScript` `React` `Vite` `Tailwind CSS` `GitHub Actions`
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</p>
 
-**Highlights**
-- Automatic public profile URL parsing with duplicate filtering
-- Official 2026 swag tiers, player caps, and Waterfall Simulator
-- Facilitator milestones and GEAR bonus tracking
-- Automated 6-hour official Google Arcade news sync
+<p>
+  <a href="https://sushanth-patel.github.io/arcade-points-calculator/"><img src="https://img.shields.io/badge/Live_Site-1F6FEB?style=flat-square&logo=googlechrome&logoColor=white" alt="Open Arcade Points Calculator live site" /></a>
+  &nbsp;
+  <a href="https://github.com/Sushanth-Patel/arcade-points-calculator"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Arcade Points Calculator GitHub repository" /></a>
+</p>
 
-**[Live Site](https://sushanth-patel.github.io/arcade-points-calculator/)** · **[Repository](https://github.com/Sushanth-Patel/arcade-points-calculator)**
+</td>
+</tr>
 
-</details>
+<tr>
+<td width="50%" valign="top">
 
-<br>
+<h3>⚡ <a href="https://github.com/Sushanth-Patel/hackathon-alert-automation">Hackathon Alert Automation</a></h3>
 
-<details>
-<summary><strong>⚡ Hackathon Alert Automation</strong> — Automated Hyderabad Hackathon Digest</summary>
+<p>Twice-daily automation that gathers Hyderabad hackathon listings, extracts structured details with the Gemini API, ranks events for students, and sends Telegram alerts on GitHub Actions.</p>
 
-<br>
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API" />
+  <img src="https://img.shields.io/badge/Telegram_Bot-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Bot" />
+</p>
 
-Twice-daily automation that collects hackathon listings, extracts structured details using the Gemini API, ranks events for engineering students, and sends alerts to Telegram.
+<p>
+  <a href="https://github.com/Sushanth-Patel/hackathon-alert-automation"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Hackathon Alert Automation GitHub repository" /></a>
+</p>
 
-**Tech:**  
-`Python` `Gemini API` `Telegram Bot` `GitHub Actions`
+</td>
 
-**Highlights**
-- Scheduled runs on GitHub Actions
-- Gemini-powered field extraction
-- Ranked notifications for students via Telegram
+<td width="50%" valign="top">
 
-**[Repository](https://github.com/Sushanth-Patel/hackathon-alert-automation)**
+<h3>🧠 <a href="https://github.com/Sushanth-Patel/Retrieval-Augmented-Generation-Pipeline">RAG Pipeline</a></h3>
 
-</details>
+<p>Multi-format document question-answering system using hybrid ChromaDB vector search and BM25 retrieval to return grounded answers with source citations and benchmarks.</p>
 
-<br>
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/RAG-0F172A?style=flat-square" alt="RAG" />
+  <img src="https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square" alt="ChromaDB" />
+  <img src="https://img.shields.io/badge/BM25-4B5563?style=flat-square" alt="BM25" />
+</p>
 
-<details>
-<summary><strong>🧠 Retrieval-Augmented Generation Pipeline</strong> — Multi-Format RAG System</summary>
+<p>
+  <a href="https://retrieval-augmented-generation-pipeline.onrender.com/"><img src="https://img.shields.io/badge/Live_Demo-1F6FEB?style=flat-square&logo=googlechrome&logoColor=white" alt="Open RAG Pipeline live demo" /></a>
+  &nbsp;
+  <a href="https://github.com/Sushanth-Patel/Retrieval-Augmented-Generation-Pipeline"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="RAG Pipeline GitHub repository" /></a>
+</p>
 
-<br>
+</td>
+</tr>
 
-RAG pipeline processing documents with vector and hybrid search to generate grounded responses with source citations.
+<tr>
+<td width="50%" valign="top">
 
-**Tech:**  
-`Python` `RAG` `ChromaDB` `BM25` `LLM APIs` `Vector Search`
+<h3>🛡️ <a href="https://github.com/Sushanth-Patel/SafeRoute-AI">SafeRoute AI</a></h3>
 
-**Highlights**
-- Multi-format document processing
-- Hybrid vector and BM25 retrieval
-- LLM-powered responses with source citations
-- Retrieval evaluation and benchmarking
+<p>AI-assisted navigation platform that combines crime records, environmental signals, and community reports to recommend safer routes in real time.</p>
 
-**[Live Demo](https://retrieval-augmented-generation-pipeline.onrender.com/)** · **[Repository](https://github.com/Sushanth-Patel/Retrieval-Augmented-Generation-Pipeline)**
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+  <img src="https://img.shields.io/badge/Google_Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white" alt="Google Maps API" />
+  <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO" />
+</p>
 
-</details>
+<p>
+  <a href="https://saferoute-frontend.onrender.com/"><img src="https://img.shields.io/badge/Live_Demo-1F6FEB?style=flat-square&logo=googlechrome&logoColor=white" alt="Open SafeRoute AI live demo" /></a>
+  &nbsp;
+  <a href="https://github.com/Sushanth-Patel/SafeRoute-AI"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="SafeRoute AI GitHub repository" /></a>
+</p>
 
-<br>
+</td>
 
-<details>
-<summary><strong>🛡️ SafeRoute AI</strong> — AI-Powered Safety Navigation</summary>
+<td width="50%" valign="top">
 
-<br>
+<h3>📱 <a href="https://github.com/Sushanth-Patel/QR-Code-Generator">QR Code Generator</a></h3>
 
-AI-powered navigation platform analyzing safety-related data and community inputs to support safer route recommendations.
+<p>Privacy-friendly web tool for creating custom QR codes with logo uploads, cropping, custom color palettes, and instant PNG or PDF downloads.</p>
 
-**Tech:**  
-`Python` `Flask` `Groq LLM` `Google Maps API` `SQLite` `Socket.IO`
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+</p>
 
-**Highlights**
-- Route analysis using mapping APIs
-- AI-assisted safety scoring
-- Crime and community-report data
-- Real-time communication
+<p>
+  <a href="https://qr-code-image-generator.netlify.app"><img src="https://img.shields.io/badge/Live_Site-1F6FEB?style=flat-square&logo=googlechrome&logoColor=white" alt="Open QR Code Generator live site" /></a>
+  &nbsp;
+  <a href="https://github.com/Sushanth-Patel/QR-Code-Generator"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="QR Code Generator GitHub repository" /></a>
+</p>
 
-**[Live Demo](https://saferoute-frontend.onrender.com/)** · **[Repository](https://github.com/Sushanth-Patel/SafeRoute-AI)**
+</td>
+</tr>
 
-</details>
+<tr>
+<td width="50%" valign="top">
 
-<br>
+<h3>🔒 <a href="https://github.com/Sushanth-Patel/Dopamine_Lock">Dopamine Lock</a></h3>
 
-<details>
-<summary><strong>📱 QR Code Generator</strong> — Custom QR Code Tool</summary>
+<p>Focus and digital wellbeing Android app built with Jetpack Compose that limits distracting apps with quizzes, urge-surfing exercises, and journaling.</p>
 
-<br>
+<p>
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+</p>
 
-Privacy-friendly QR code generator supporting URLs, logo uploads, cropping, color customization, and PNG or PDF downloads.
+<p>
+  <a href="https://github.com/Sushanth-Patel/Dopamine_Lock/releases/download/v1.0.0/app-debug.apk"><img src="https://img.shields.io/badge/Download_APK-3DDC84?style=flat-square&logo=android&logoColor=black" alt="Download Dopamine Lock APK" /></a>
+  &nbsp;
+  <a href="https://github.com/Sushanth-Patel/Dopamine_Lock"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Dopamine Lock GitHub repository" /></a>
+</p>
 
-**Tech:**  
-`HTML` `CSS` `JavaScript`
+</td>
 
-**[Live Site](https://qr-code-image-generator.netlify.app)** · **[Repository](https://github.com/Sushanth-Patel/QR-Code-Generator)**
+<td width="50%" valign="top">
 
-</details>
+<h3>💬 <a href="https://github.com/Sushanth-Patel/Chat-Application">Chat Application</a></h3>
 
-<br>
+<p>Real-time Android messaging app powered by Firebase with OTP authentication, user search, instant chat delivery, and push notifications.</p>
 
-<details>
-<summary><strong>🔒 Dopamine Lock</strong> — Focus &amp; Digital Wellbeing Android Application</summary>
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase" />
+</p>
 
-<br>
+<p>
+  <a href="https://github.com/Sushanth-Patel/Chat-Application/releases/download/v1.0.0/app-debug.apk"><img src="https://img.shields.io/badge/Download_APK-3DDC84?style=flat-square&logo=android&logoColor=black" alt="Download Chat Application APK" /></a>
+  &nbsp;
+  <a href="https://github.com/Sushanth-Patel/Chat-Application"><img src="https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white" alt="Chat Application GitHub repository" /></a>
+</p>
 
-Android application built with Jetpack Compose that reduces distracting app usage through app blocking, quizzes, urge-surfing exercises, and journaling.
-
-**Tech:**  
-`Kotlin` `Jetpack Compose` `Android`
-
-**[Download APK](https://github.com/Sushanth-Patel/Dopamine_Lock/releases/download/v1.0.0/app-debug.apk)** · **[Repository](https://github.com/Sushanth-Patel/Dopamine_Lock)**
-
-</details>
-
-<br>
-
-<details>
-<summary><strong>💬 Chat Application</strong> — Real-Time Android Messaging</summary>
-
-<br>
-
-Real-time Android chat application with Firebase authentication, user search, messaging, and push notifications.
-
-**Tech:**  
-`Java` `Android` `Firebase`
-
-**Highlights**
-- OTP authentication
-- User search
-- Real-time messaging
-- Push notifications
-
-**[Download APK](https://github.com/Sushanth-Patel/Chat-Application/releases/download/v1.0.0/app-debug.apk)** · **[Repository](https://github.com/Sushanth-Patel/Chat-Application)**
-
-</details>
+</td>
+</tr>
+</table>
 
 ---
 
