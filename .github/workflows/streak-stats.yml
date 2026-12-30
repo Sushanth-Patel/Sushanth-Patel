@@ -1,0 +1,45 @@
+name: Update streak stats
+
+on:
+  schedule:
+    # Run every 6 hours (offset to :15 past to avoid peak :00 queue delays)
+    # 00:15, 06:15, 12:15, 18:15 UTC (05:45, 11:45, 17:45, 23:45 IST)
+    - cron: "15 */6 * * *"
+  push:
+    paths:
+      - ".github/workflows/streak-stats.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: streak-stats
+  cancel-in-progress: false
+
+jobs:
+  update-streak:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Generate streak stats
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&theme=tokyonight&hide_border=true&disable_animations=true
+          path: profile/streak.svg
+
+      - name: Commit streak stats
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/streak.svg
+          if git diff --staged --quiet; then
+            echo "No streak stats changes to commit."
+          else
+            git commit -m "chore: update streak stats badge [skip ci]"
+            git pull --rebase --autostash origin "${{ github.ref_name }}"
+            git push
+          fi

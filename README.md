@@ -301,7 +301,7 @@ I focus on turning ideas into reliable software, from REST APIs and real-time me
 <br>
 
 <img
-  src="https://streak-stats.demolab.com?user=Sushanth-Patel&theme=tokyonight&hide_border=true"
+  src="./profile/streak.svg"
   alt="Sushanth Patel GitHub contribution streak stats"
   width="70%"
 />
